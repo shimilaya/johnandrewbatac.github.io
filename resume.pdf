@@ -1,0 +1,127 @@
+%PDF-1.4
+1 0 obj
+<< /Type /Catalog /Pages 2 0 R >>
+endobj
+2 0 obj
+<< /Type /Pages /Kids [5 0 R 7 0 R] /Count 2 >>
+endobj
+3 0 obj
+<< /Type /Font /Subtype /Type1 /BaseFont /Helvetica >>
+endobj
+4 0 obj
+<< /Type /Font /Subtype /Type1 /BaseFont /Helvetica-Bold >>
+endobj
+5 0 obj
+<< /Type /Page /Parent 2 0 R /MediaBox [0 0 612 792] /Resources << /Font << /F1 3 0 R /F2 4 0 R >> >> /Contents 6 0 R >>
+endobj
+6 0 obj
+<< /Length 4471 >>
+stream
+0.08 0.19 0.28 rg BT /F2 23 Tf 1 0 0 1 48 744 Tm (JOHN ANDREW BATAC) Tj ET
+0.19 0.23 0.27 rg BT /F1 10 Tf 1 0 0 1 48 722 Tm (Senior System Administrator  |  andrew.anis16@gmail.com) Tj ET
+0.08 0.19 0.28 RG 1.5 w 48 705 m 564 705 l S
+0.08 0.19 0.28 rg BT /F2 11 Tf 1 0 0 1 48 683 Tm (TECHNICAL SKILLS) Tj ET
+0.19 0.23 0.27 rg BT /F1 9.5 Tf 1 0 0 1 48 666 Tm (Systems administration: Windows Server, Active Directory, Group Policy, Microsoft Entra ID,) Tj ET
+0.19 0.23 0.27 rg BT /F1 9.5 Tf 1 0 0 1 48 654 Tm (JumpCloud, macOS administration) Tj ET
+0.19 0.23 0.27 rg BT /F1 9.5 Tf 1 0 0 1 48 642 Tm (Endpoint & operations: ManageEngine Endpoint Central, patch management, software deployment, Ops) Tj ET
+0.19 0.23 0.27 rg BT /F1 9.5 Tf 1 0 0 1 48 630 Tm (Nexus, IT asset management, technical documentation) Tj ET
+0.19 0.23 0.27 rg BT /F1 9.5 Tf 1 0 0 1 48 618 Tm (Cloud & productivity: AWS virtual machines, Microsoft Entra ID, Google Workspace) Tj ET
+0.19 0.23 0.27 rg BT /F1 9.5 Tf 1 0 0 1 48 606 Tm (Networking & storage: TCP/IP, DNS, DHCP, LAN/WAN, UniFi, MikroTik, pfSense, Synology NAS, RAID and) Tj ET
+0.19 0.23 0.27 rg BT /F1 9.5 Tf 1 0 0 1 48 594 Tm (backup planning) Tj ET
+0.19 0.23 0.27 rg BT /F1 9.5 Tf 1 0 0 1 48 582 Tm (Business applications: Microsoft Dynamics NAV, Xscribe ERP, SailPoint IGA, POS and queueing systems) Tj ET
+0.19 0.23 0.27 rg BT /F1 9.5 Tf 1 0 0 1 48 570 Tm (Technical support: Level 2/3 support, hardware maintenance, CCTV/NVR, RFID door access, remote) Tj ET
+0.19 0.23 0.27 rg BT /F1 9.5 Tf 1 0 0 1 48 558 Tm (support) Tj ET
+0.08 0.19 0.28 rg BT /F2 11 Tf 1 0 0 1 48 534 Tm (PROFESSIONAL EXPERIENCE) Tj ET
+0.19 0.23 0.27 rg BT /F2 12 Tf 1 0 0 1 48 517 Tm (Novare Technologies Inc.) Tj ET
+0.19 0.23 0.27 rg BT /F2 10 Tf 1 0 0 1 48 502 Tm (Senior System Administrator  |  November 2026 - Present) Tj ET
+0.19 0.23 0.27 rg BT /F1 10 Tf 1 0 0 1 51 486 Tm (-) Tj ET
+0.19 0.23 0.27 rg BT /F1 10 Tf 1 0 0 1 62 486 Tm (Administer Microsoft Entra ID and user authentication methods, including MFA.) Tj ET
+0.19 0.23 0.27 rg BT /F1 10 Tf 1 0 0 1 51 473 Tm (-) Tj ET
+0.19 0.23 0.27 rg BT /F1 10 Tf 1 0 0 1 62 473 Tm (Manage enterprise workstations and servers through ManageEngine Endpoint Central, including) Tj ET
+0.19 0.23 0.27 rg BT /F1 10 Tf 1 0 0 1 62 460 Tm (patching, software deployment and vulnerability monitoring.) Tj ET
+0.19 0.23 0.27 rg BT /F1 10 Tf 1 0 0 1 51 447 Tm (-) Tj ET
+0.19 0.23 0.27 rg BT /F1 10 Tf 1 0 0 1 62 447 Tm (Administer JumpCloud and Active Directory, including macOS user binding, Group Policy, group) Tj ET
+0.19 0.23 0.27 rg BT /F1 10 Tf 1 0 0 1 62 434 Tm (membership and organizational units.) Tj ET
+0.19 0.23 0.27 rg BT /F1 10 Tf 1 0 0 1 51 421 Tm (-) Tj ET
+0.19 0.23 0.27 rg BT /F1 10 Tf 1 0 0 1 62 421 Tm (Monitor server health, availability, downtime and alerts using Ops Nexus.) Tj ET
+0.19 0.23 0.27 rg BT /F1 10 Tf 1 0 0 1 51 408 Tm (-) Tj ET
+0.19 0.23 0.27 rg BT /F1 10 Tf 1 0 0 1 62 408 Tm (Perform AWS virtual machine updates and maintenance, review SailPoint provisioning requests) Tj ET
+0.19 0.23 0.27 rg BT /F1 10 Tf 1 0 0 1 62 395 Tm (and report on server and workstation patch status.) Tj ET
+0.19 0.23 0.27 rg BT /F2 12 Tf 1 0 0 1 48 370 Tm (BSP & Company Inc.) Tj ET
+0.19 0.23 0.27 rg BT /F2 10 Tf 1 0 0 1 48 355 Tm (IT Administrator  |  April 2026 - November 2026) Tj ET
+0.19 0.23 0.27 rg BT /F1 10 Tf 1 0 0 1 51 339 Tm (-) Tj ET
+0.19 0.23 0.27 rg BT /F1 10 Tf 1 0 0 1 62 339 Tm (Managed daily IT infrastructure and operations as the sole IT Administrator.) Tj ET
+0.19 0.23 0.27 rg BT /F1 10 Tf 1 0 0 1 51 326 Tm (-) Tj ET
+0.19 0.23 0.27 rg BT /F1 10 Tf 1 0 0 1 62 326 Tm (Administered Windows Server, Active Directory, Group Policy, DNS, DHCP and user accounts.) Tj ET
+0.19 0.23 0.27 rg BT /F1 10 Tf 1 0 0 1 51 313 Tm (-) Tj ET
+0.19 0.23 0.27 rg BT /F1 10 Tf 1 0 0 1 62 313 Tm (Supported Microsoft Dynamics NAV, Xscribe ERP and Google Workspace.) Tj ET
+0.19 0.23 0.27 rg BT /F1 10 Tf 1 0 0 1 51 300 Tm (-) Tj ET
+0.19 0.23 0.27 rg BT /F1 10 Tf 1 0 0 1 62 300 Tm (Maintained UniFi networking equipment, Synology NAS, backups and recovery planning.) Tj ET
+0.19 0.23 0.27 rg BT /F1 10 Tf 1 0 0 1 51 287 Tm (-) Tj ET
+0.19 0.23 0.27 rg BT /F1 10 Tf 1 0 0 1 62 287 Tm (Deployed endpoints and peripherals, provided Level 2/3 support and maintained asset records) Tj ET
+0.19 0.23 0.27 rg BT /F1 10 Tf 1 0 0 1 62 274 Tm (and documentation.) Tj ET
+0.4 0.45 0.5 rg BT /F1 9 Tf 1 0 0 1 530 32 Tm (1 / 2) Tj ET
+endstream
+endobj
+7 0 obj
+<< /Type /Page /Parent 2 0 R /MediaBox [0 0 612 792] /Resources << /Font << /F1 3 0 R /F2 4 0 R >> >> /Contents 8 0 R >>
+endobj
+8 0 obj
+<< /Length 3606 >>
+stream
+0.08 0.19 0.28 rg BT /F2 23 Tf 1 0 0 1 48 744 Tm (JOHN ANDREW BATAC) Tj ET
+0.19 0.23 0.27 rg BT /F1 10 Tf 1 0 0 1 48 722 Tm (Senior System Administrator  |  andrew.anis16@gmail.com) Tj ET
+0.08 0.19 0.28 RG 1.5 w 48 705 m 564 705 l S
+0.08 0.19 0.28 rg BT /F2 11 Tf 1 0 0 1 48 683 Tm (PROFESSIONAL EXPERIENCE CONTINUED) Tj ET
+0.19 0.23 0.27 rg BT /F2 12 Tf 1 0 0 1 48 666 Tm (AHM Outsourcing Inc.) Tj ET
+0.19 0.23 0.27 rg BT /F2 10 Tf 1 0 0 1 48 651 Tm (IT Support Specialist L2  |  August 2022 - April 2026) Tj ET
+0.19 0.23 0.27 rg BT /F1 10 Tf 1 0 0 1 51 635 Tm (-) Tj ET
+0.19 0.23 0.27 rg BT /F1 10 Tf 1 0 0 1 62 635 Tm (Handled technical support tickets and Level 2 support across multiple business locations.) Tj ET
+0.19 0.23 0.27 rg BT /F1 10 Tf 1 0 0 1 51 622 Tm (-) Tj ET
+0.19 0.23 0.27 rg BT /F1 10 Tf 1 0 0 1 62 622 Tm (Administered Windows Server, Active Directory and user accounts.) Tj ET
+0.19 0.23 0.27 rg BT /F1 10 Tf 1 0 0 1 51 609 Tm (-) Tj ET
+0.19 0.23 0.27 rg BT /F1 10 Tf 1 0 0 1 62 609 Tm (Supported remote offices, server deployments, network infrastructure, structured cabling and) Tj ET
+0.19 0.23 0.27 rg BT /F1 10 Tf 1 0 0 1 62 596 Tm (network tagging.) Tj ET
+0.19 0.23 0.27 rg BT /F1 10 Tf 1 0 0 1 51 583 Tm (-) Tj ET
+0.19 0.23 0.27 rg BT /F1 10 Tf 1 0 0 1 62 583 Tm (Supported RFID door access, ERP applications, printers and CCTV/NVR systems.) Tj ET
+0.19 0.23 0.27 rg BT /F2 12 Tf 1 0 0 1 48 558 Tm (Modern Tech Computer Systems Inc.) Tj ET
+0.19 0.23 0.27 rg BT /F2 10 Tf 1 0 0 1 48 543 Tm (IT Support Specialist \(Part-time\)  |  May 2024 - December 2025) Tj ET
+0.19 0.23 0.27 rg BT /F1 10 Tf 1 0 0 1 51 527 Tm (-) Tj ET
+0.19 0.23 0.27 rg BT /F1 10 Tf 1 0 0 1 62 527 Tm (Installed, configured and supported retail POS hardware and software.) Tj ET
+0.19 0.23 0.27 rg BT /F1 10 Tf 1 0 0 1 51 514 Tm (-) Tj ET
+0.19 0.23 0.27 rg BT /F1 10 Tf 1 0 0 1 62 514 Tm (Deployed and maintained automated queueing systems for banking clients.) Tj ET
+0.19 0.23 0.27 rg BT /F1 10 Tf 1 0 0 1 51 501 Tm (-) Tj ET
+0.19 0.23 0.27 rg BT /F1 10 Tf 1 0 0 1 62 501 Tm (Provided onsite and remote technical support, hardware maintenance and software configuration.) Tj ET
+0.19 0.23 0.27 rg BT /F2 12 Tf 1 0 0 1 48 476 Tm (Tech Buddy IT Solutions) Tj ET
+0.19 0.23 0.27 rg BT /F2 10 Tf 1 0 0 1 48 461 Tm (Technician / Sales Manager  |  May 2019 - August 2022) Tj ET
+0.19 0.23 0.27 rg BT /F1 10 Tf 1 0 0 1 51 445 Tm (-) Tj ET
+0.19 0.23 0.27 rg BT /F1 10 Tf 1 0 0 1 62 445 Tm (Diagnosed and repaired desktops, laptops, printers and other computer hardware.) Tj ET
+0.19 0.23 0.27 rg BT /F1 10 Tf 1 0 0 1 51 432 Tm (-) Tj ET
+0.19 0.23 0.27 rg BT /F1 10 Tf 1 0 0 1 62 432 Tm (Installed operating systems, software, CCTV equipment and network devices.) Tj ET
+0.19 0.23 0.27 rg BT /F1 10 Tf 1 0 0 1 51 419 Tm (-) Tj ET
+0.19 0.23 0.27 rg BT /F1 10 Tf 1 0 0 1 62 419 Tm (Managed IT product sales, inventory and point-of-sale transactions.) Tj ET
+0.19 0.23 0.27 rg BT /F1 10 Tf 1 0 0 1 51 406 Tm (-) Tj ET
+0.19 0.23 0.27 rg BT /F1 10 Tf 1 0 0 1 62 406 Tm (Provided onsite client support, system deployment, user training and billing collection.) Tj ET
+0.08 0.19 0.28 rg BT /F2 11 Tf 1 0 0 1 48 381 Tm (EDUCATION & LANGUAGES) Tj ET
+0.19 0.23 0.27 rg BT /F1 10 Tf 1 0 0 1 48 364 Tm (Pamantasan ng Lungsod ng Muntinlupa  |  College, 2022 - 2026) Tj ET
+0.19 0.23 0.27 rg BT /F1 10 Tf 1 0 0 1 48 349 Tm (San Pedro Relocation Center National High School  |  2016 - 2022) Tj ET
+0.19 0.23 0.27 rg BT /F1 10 Tf 1 0 0 1 48 334 Tm (Languages: Tagalog, English) Tj ET
+0.4 0.45 0.5 rg BT /F1 9 Tf 1 0 0 1 530 32 Tm (2 / 2) Tj ET
+endstream
+endobj
+xref
+0 9
+0000000000 65535 f 
+0000000009 00000 n 
+0000000058 00000 n 
+0000000121 00000 n 
+0000000191 00000 n 
+0000000266 00000 n 
+0000000402 00000 n 
+0000004924 00000 n 
+0000005060 00000 n 
+trailer
+<< /Size 9 /Root 1 0 R >>
+startxref
+8717
+%%EOF
